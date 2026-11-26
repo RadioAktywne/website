@@ -135,7 +135,7 @@ const raThemeTypeScript: RaThemeTypeScript = {
         muted: false,
         volume: 1,
         source: {
-          url: "https://listen.radioaktywne.pl/ramp3",
+          url: "https://radioaktywne.pl/listen/ramp3",
           title: null,
         },
       },
